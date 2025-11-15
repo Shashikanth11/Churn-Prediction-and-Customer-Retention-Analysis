@@ -1,0 +1,37 @@
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[project]
+name = "churn_prediction_and_customer_retention_analysis"
+version = "0.0.1"
+description = "Developed a Customer Churn Predictive Model to forecast high-risk accounts within the next month, enabling targeted retention and revenue recovery. Focuses on Marketing Optimization \u0026 Subscription Renewal Strategy. Key challenges addressed include imbalanced data and complex customer behavior for a cost-efficient path to maximizing Customer Lifetime Value (LTV)."
+authors = [
+  { name = "Shashikanth Senthil Kumar" },
+]
+license = { file = "LICENSE" }
+readme = "README.md"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License"
+]
+dependencies = [
+    "pip",
+    "python-dotenv",
+    "ruff",
+]
+requires-python = "~=3.10.0"
+
+
+[tool.ruff]
+line-length = 99
+src = ["churn_prediction_and_customer_retention_analysis"]
+include = ["pyproject.toml", "churn_prediction_and_customer_retention_analysis/**/*.py"]
+
+[tool.ruff.lint]
+extend-select = ["I"]  # Add import sorting
+
+[tool.ruff.lint.isort]
+known-first-party = ["churn_prediction_and_customer_retention_analysis"]
+force-sort-within-sections = true
+
